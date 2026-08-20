@@ -1,0 +1,11 @@
+{
+  "name":"task-management-application",
+  "version":"1.0.0",
+  "scripts":{"start":"node server.js","dev":"node server.js"},
+  "dependencies":{
+    "bcryptjs":"^2.4.3",
+    "express":"^4.21.2",
+    "jsonwebtoken":"^9.0.2",
+    "ws":"^8.18.0"
+  }
+}
